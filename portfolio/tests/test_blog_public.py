@@ -129,6 +129,9 @@ class SitemapLastmodTest(PublicBlogTestCase):
     def test_static_pages_use_the_latest_post_not_the_current_time(self):
         latest = BlogPost.objects.order_by('-updated_at').first().updated_at
         response = self.client.get('/sitemap.xml')
-        self.assertContains(response, f'<lastmod>{latest.date().isoformat()}</lastmod>')
+        # The sitemap renders lastmod in TIME_ZONE; comparing against the UTC
+        # date made this fail every evening between 20:00 and midnight local.
+        expected = timezone.localtime(latest).date().isoformat()
+        self.assertContains(response, f'<lastmod>{expected}</lastmod>')
         home = response.content.decode().split('</url>')[0]
         self.assertIn('<lastmod>', home)
