@@ -526,7 +526,7 @@ class BlogDetailSubscribeCtaTest(TestCase):
                 {'site_config': config},
             )
         self.assertIn('Suscribirse', html)
-        self.assertIn('Entérate cuando se publiquen nuevos posts.', html)
+        self.assertIn('Entérate cuando se publiquen nuevos artículos.', html)
 
 
 class UmamiScriptTest(TestCase):
