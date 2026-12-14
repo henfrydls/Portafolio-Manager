@@ -135,3 +135,23 @@ class SitemapLastmodTest(PublicBlogTestCase):
         self.assertContains(response, f'<lastmod>{expected}</lastmod>')
         home = response.content.decode().split('</url>')[0]
         self.assertIn('<lastmod>', home)
+
+
+class SpanishBlogWordingTest(PublicBlogTestCase):
+    """In Spanish, a blog post is an "artículo" (it once rendered as "Puestos")."""
+
+    def setUp(self):
+        super().setUp()
+        self.post = self.make_post('wording', "Wording", spanish_title="Redacción")
+
+    def test_post_list_says_articulos(self):
+        html = self.client.get('/es/posts/').content.decode()
+        self.assertIn('<h1 class="blog-title">Artículos</h1>', html)
+        self.assertIn('Todos los artículos', html)
+        self.assertNotIn('Puestos', html)
+        self.assertNotIn('Todos los Posts', html)
+
+    def test_post_breadcrumb_is_in_spanish(self):
+        html = self.client.get('/es/post/wording/').content.decode()
+        self.assertIn('class="breadcrumb-link">Inicio</a>', html)
+        self.assertIn('class="breadcrumb-link">Artículos</a>', html)

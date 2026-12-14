@@ -3018,7 +3018,7 @@ msgstr "Volver a la cartera"
 #: templates/portfolio/blog_detail.html:33
 #: templates/portfolio/blog_list.html:13 templates/portfolio/blog_list.html:28
 msgid "Home"
-msgstr "Home"
+msgstr "Inicio"
 
 #: templates/portfolio/blog_detail.html:21
 #: templates/portfolio/blog_list.html:16 templates/portfolio/home.html:85
