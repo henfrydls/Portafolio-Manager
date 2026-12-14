@@ -36,6 +36,11 @@ class ImageOptimizer:
     
     # Supported formats
     SUPPORTED_FORMATS = ['JPEG', 'PNG', 'WEBP']
+
+    # Blog featured images double as og:image. WhatsApp ignores preview
+    # images above roughly 300 KB and falls back to the site icon, so blog
+    # images are optimized whenever they exceed this size.
+    SOCIAL_PREVIEW_MAX_MB = 0.3
     
     @classmethod
     def optimize_profile_image(cls, image_file, target_size=500, quality='high'):
@@ -309,7 +314,8 @@ def optimize_uploaded_image(image_field, image_type='project', quality='medium')
             )
         else:
             # Check if optimization is needed for other image types
-            if not ImageOptimizer.should_optimize(original_file):
+            max_size_mb = ImageOptimizer.SOCIAL_PREVIEW_MAX_MB if image_type == 'blog' else 2
+            if not ImageOptimizer.should_optimize(original_file, max_size_mb=max_size_mb):
                 return False
             
             optimized_file = ImageOptimizer.optimize_image(
