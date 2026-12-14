@@ -402,7 +402,7 @@ msgstr "Ver el sitio"
 #: templates/portfolio/admin/blogpost_list.html:106
 #: templates/portfolio/admin_dashboard.html:464
 msgid "Blog Posts"
-msgstr "Blog Posts"
+msgstr "Artículos del blog"
 
 #: templates/portfolio/admin/base_admin.html:577
 #: templates/portfolio/admin/knowledgebase_list.html:55
@@ -451,7 +451,7 @@ msgstr "Error de conexión"
 
 #: templates/portfolio/admin/blogpost_confirm_delete.html:5
 msgid "Delete Post"
-msgstr "Suprimir el puesto"
+msgstr "Eliminar artículo"
 
 #: templates/portfolio/admin/blogpost_confirm_delete.html:9
 #: templates/portfolio/admin/blogpost_form.html:61
@@ -478,7 +478,7 @@ msgstr "¡Atención!"
 
 #: templates/portfolio/admin/blogpost_confirm_delete.html:25
 msgid "This action cannot be undone. The post will be permanently deleted."
-msgstr "Esta acción no se puede deshacer. El puesto será eliminado permanentemente."
+msgstr "Esta acción no se puede deshacer. El artículo se eliminará de forma permanente."
 
 #: templates/portfolio/admin/blogpost_confirm_delete.html:46
 #: templates/portfolio/admin/education_confirm_delete.html:32
@@ -564,7 +564,7 @@ msgstr "Edita en su lugar"
 
 #: templates/portfolio/admin/blogpost_confirm_delete.html:94
 msgid "Yes, delete post"
-msgstr "Sí, borra el post"
+msgstr "Sí, eliminar artículo"
 
 #: templates/portfolio/admin/blogpost_confirm_delete.html:108
 msgid ""
@@ -575,17 +575,17 @@ msgstr "¿Estás absolutamente seguro de que quieres eliminar esta publicación?
 #: templates/portfolio/admin/blogpost_form.html:7
 #: templates/portfolio/admin/blogpost_form.html:88
 msgid "Edit Post"
-msgstr "Edición"
+msgstr "Editar artículo"
 
 #: templates/portfolio/admin/blogpost_form.html:7
 #: templates/portfolio/admin/blogpost_form.html:88
 #: templates/portfolio/admin/blogpost_list.html:58
 msgid "New Post"
-msgstr "Nuevo puesto"
+msgstr "Nuevo artículo"
 
 #: templates/portfolio/admin/blogpost_form.html:65
 msgid "View Post"
-msgstr "View Post"
+msgstr "Ver artículo"
 
 #: templates/portfolio/admin/blogpost_form.html:76
 msgid "Markdown:"
@@ -599,11 +599,11 @@ msgstr "Información básica"
 
 #: templates/portfolio/admin/blogpost_form.html:108
 msgid "Brief summary that will appear in post lists"
-msgstr "Breve resumen que aparecerá en las listas de puestos"
+msgstr "Resumen breve que aparecerá en las listas de artículos"
 
 #: templates/portfolio/admin/blogpost_form.html:115
 msgid "Full post content (supports Markdown)"
-msgstr "Contenido completo de correos (apoye Markdown)"
+msgstr "Contenido completo del artículo (admite Markdown)"
 
 #: templates/portfolio/admin/blogpost_form.html:124
 #: templates/portfolio/admin/profile_form.html:160
@@ -613,7 +613,7 @@ msgstr "Imagen actual:"
 
 #: templates/portfolio/admin/blogpost_form.html:131
 msgid "Post Details"
-msgstr "Detalles del puesto"
+msgstr "Detalles del artículo"
 
 #: templates/portfolio/admin/blogpost_form.html:147
 msgid "Tags separated by commas (e.g: django, python, web)"
@@ -696,7 +696,7 @@ msgstr "Gestione sus publicaciones, borradores y contenidos publicados"
 
 #: templates/portfolio/admin/blogpost_list.html:67
 msgid "Search posts"
-msgstr "Puestos de búsqueda"
+msgstr "Buscar artículos"
 
 #: templates/portfolio/admin/blogpost_list.html:69
 msgid "Title, content..."
@@ -779,7 +779,7 @@ msgstr "Despejado"
 
 #: templates/portfolio/admin/blogpost_list.html:107
 msgid "posts shown"
-msgstr "puestos indicados"
+msgstr "artículos mostrados"
 
 #: templates/portfolio/admin/blogpost_list.html:107
 #: templates/portfolio/admin/category_list.html:49
@@ -802,7 +802,7 @@ msgstr "La traducción automática está actualmente deshabilitada. Las traducci
 
 #: templates/portfolio/admin/blogpost_list.html:122
 msgid "Post"
-msgstr "Puesto"
+msgstr "Artículo"
 
 #: templates/portfolio/admin/blogpost_list.html:123
 #: templates/portfolio/admin/education_list.html:24
@@ -895,19 +895,19 @@ msgstr "Eliminar"
 
 #: templates/portfolio/admin/blogpost_list.html:245
 msgid "No posts"
-msgstr "No hay puestos"
+msgstr "No hay artículos"
 
 #: templates/portfolio/admin/blogpost_list.html:248
 msgid "No posts found with the applied filters."
-msgstr "No hay postes encontrados con los filtros aplicados."
+msgstr "No se encontraron artículos con los filtros aplicados."
 
 #: templates/portfolio/admin/blogpost_list.html:250
 msgid "Start by creating your first blog post."
-msgstr "Empieza por crear tu primer blog."
+msgstr "Empieza creando tu primer artículo."
 
 #: templates/portfolio/admin/blogpost_list.html:254
 msgid "Create Post"
-msgstr "Crear publicación"
+msgstr "Crear artículo"
 
 #: templates/portfolio/admin/blogpost_list.html:273
 #: templates/portfolio/admin/category_list.html:152
@@ -940,7 +940,7 @@ msgstr "de"
 
 #: templates/portfolio/admin/blogpost_list.html:365
 msgid "Are you sure you want to publish this post?"
-msgstr "¿Seguro que quieres publicar este post?"
+msgstr "¿Seguro que quieres publicar este artículo?"
 
 #: templates/portfolio/admin/category_confirm_delete.html:5
 #: templates/portfolio/admin/category_confirm_delete.html:43
@@ -988,7 +988,7 @@ msgstr "Actualice los detalles para esta categoría de blog."
 
 #: templates/portfolio/admin/category_form.html:12
 msgid "Create a category to group related blog posts."
-msgstr "Crear una categoría para los mensajes de blog relacionados con grupos."
+msgstr "Crea una categoría para agrupar artículos relacionados."
 
 #: templates/portfolio/admin/category_form.html:32
 msgid "Adjust the metadata and translations for this category."
@@ -1060,7 +1060,7 @@ msgstr "categorías"
 #: templates/portfolio/blog_detail.html:35
 #: templates/portfolio/blog_list.html:30 templates/portfolio/blog_list.html:39
 msgid "Posts"
-msgstr "Puestos"
+msgstr "Artículos"
 
 #: templates/portfolio/admin/category_list.html:62
 #: templates/portfolio/admin/projecttype_list.html:62
@@ -2723,7 +2723,7 @@ msgstr "Visitas durante los últimos 30 días"
 
 #: templates/portfolio/admin_dashboard.html:507
 msgid "New Blog Post"
-msgstr "Nuevo Blog"
+msgstr "Nuevo artículo"
 
 #: templates/portfolio/admin_dashboard.html:508
 msgid "Create a new article or tutorial"
@@ -2763,11 +2763,11 @@ msgstr "Gestión de contenidos"
 
 #: templates/portfolio/admin_dashboard.html:572
 msgid "Manage Blog Posts"
-msgstr "Gestionar Blogs"
+msgstr "Gestionar artículos"
 
 #: templates/portfolio/admin_dashboard.html:573
 msgid "posts total"
-msgstr "total de puestos"
+msgstr "artículos en total"
 
 #: templates/portfolio/admin_dashboard.html:582
 msgid "Manage Projects"
@@ -2836,15 +2836,15 @@ msgstr "Nuevos mensajes de contacto aparecerán aquí"
 
 #: templates/portfolio/admin_dashboard.html:695
 msgid "Recent Posts"
-msgstr "Puestos recientes"
+msgstr "Artículos recientes"
 
 #: templates/portfolio/admin_dashboard.html:718
 msgid "No recent posts"
-msgstr "No hay puestos recientes"
+msgstr "No hay artículos recientes"
 
 #: templates/portfolio/admin_dashboard.html:719
 msgid "New blog posts will appear here"
-msgstr "Nuevas entradas de blog aparecerán aquí"
+msgstr "Los nuevos artículos aparecerán aquí"
 
 #: templates/portfolio/admin_dashboard.html:727
 msgid "Analytics Overview"
@@ -2956,7 +2956,7 @@ msgstr "Creación de contenidos"
 
 #: templates/portfolio/analytics.html:528
 msgid "Blog posts published by month"
-msgstr "Blogs publicados por mes"
+msgstr "Artículos publicados por mes"
 
 #: templates/portfolio/analytics.html:538
 msgid "Content Overview"
@@ -2968,7 +2968,7 @@ msgstr "Estadísticas de contenido actual"
 
 #: templates/portfolio/analytics.html:545
 msgid "Published Posts"
-msgstr "Publicados"
+msgstr "Artículos publicados"
 
 #: templates/portfolio/analytics.html:549
 msgid "Public Projects"
@@ -2976,7 +2976,7 @@ msgstr "Proyectos públicos"
 
 #: templates/portfolio/analytics.html:553
 msgid "Draft Posts"
-msgstr "Proyecto de artículos"
+msgstr "Borradores"
 
 #: templates/portfolio/analytics.html:566
 msgid "Most Visited Pages"
@@ -3023,7 +3023,7 @@ msgstr "Home"
 #: templates/portfolio/blog_detail.html:21
 #: templates/portfolio/blog_list.html:16 templates/portfolio/home.html:85
 msgid "All Posts"
-msgstr "Todos los puestos"
+msgstr "Todos los artículos"
 
 #: templates/portfolio/blog_detail.html:22
 #: templates/portfolio/blog_list.html:17 templates/portfolio/home.html:84
@@ -3049,7 +3049,7 @@ msgstr "Artículo"
 
 #: templates/portfolio/blog_detail.html:88
 msgid "Share this post"
-msgstr "Compartir este post"
+msgstr "Compartir este artículo"
 
 #: templates/portfolio/blog_detail.html:93
 #: templates/portfolio/blog_detail.html:128
@@ -3082,7 +3082,7 @@ msgstr "Mediana"
 
 #: templates/portfolio/blog_detail.html:126
 msgid "LinkedIn Post"
-msgstr "Enlaces In Post"
+msgstr "Publicación de LinkedIn"
 
 #: templates/portfolio/blog_detail.html:139
 #: templates/portfolio/blog_detail.html:281
@@ -3095,7 +3095,7 @@ msgstr "Ponte en contacto"
 
 #: templates/portfolio/blog_detail.html:214
 msgid "Enjoyed this post?"
-msgstr "¿Disfrutó de este post?"
+msgstr "¿Te gustó este artículo?"
 
 #: templates/portfolio/blog_detail.html:215
 msgid "Let's discuss your next project or share thoughts on this topic."
@@ -3144,11 +3144,11 @@ msgstr "Todos"
 
 #: templates/portfolio/blog_list.html:66
 msgid "Search posts..."
-msgstr "Buscar puestos..."
+msgstr "Buscar artículos..."
 
 #: templates/portfolio/blog_list.html:127
 msgid "No posts found"
-msgstr "No se han encontrado puestos"
+msgstr "No se encontraron artículos"
 
 #: templates/portfolio/blog_list.html:130
 #: templates/portfolio/project_list.html:189
@@ -3157,7 +3157,7 @@ msgstr "Intenta ajustar tus filtros de búsqueda."
 
 #: templates/portfolio/blog_list.html:132
 msgid "No posts have been published yet."
-msgstr "Todavía no se han publicado puestos."
+msgstr "Todavía no se han publicado artículos."
 
 #: templates/portfolio/blog_list.html:137
 #: templates/portfolio/project_list.html:196
@@ -3648,13 +3648,13 @@ msgid "Newsletter"
 msgstr "Newsletter"
 
 msgid "Get notified when new posts are published."
-msgstr "Entérate cuando se publiquen nuevos posts."
+msgstr "Entérate cuando se publiquen nuevos artículos."
 
 msgid "Subscribe"
 msgstr "Suscribirse"
 
 msgid "Destination of the end-of-post subscribe button. Leave empty to keep the contact CTA."
-msgstr "Destino del botón de suscripción al final de cada post. Vacío mantiene el CTA de contacto."
+msgstr "Destino del botón de suscripción al final de cada artículo. Si se deja vacío, se mantiene el CTA de contacto."
 
 msgid "Optional. Replaces the generic 'Newsletter' heading."
 msgstr "Opcional. Reemplaza el título genérico 'Newsletter'."
