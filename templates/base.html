@@ -523,6 +523,30 @@
     <!-- Structured Data -->
     {% block structured_data %}{% endblock %}
 
+    <!-- Keep fixed bars on the visible area of the screen -->
+    <script>
+        (function () {
+            // When Android Chrome hides its toolbar it can leave the visual
+            // viewport offset from the layout viewport (visualViewport.offsetTop
+            // around 8px), without reporting a safe-area inset. Fixed elements
+            // follow the layout viewport, so the mobile header ended up partly
+            // under the status bar. Follow the visual viewport instead.
+            var vv = window.visualViewport;
+            if (!vv) { return; }
+            function sync() {
+                // Leave pinch-zoom alone: only correct at the default scale.
+                var offset = Math.abs(vv.scale - 1) < 0.01 ? Math.max(0, vv.offsetTop) : 0;
+                var transform = offset ? 'translateY(' + offset + 'px)' : '';
+                document.querySelectorAll('.mobile-header, .reading-progress')
+                    .forEach(function (el) { el.style.transform = transform; });
+            }
+            vv.addEventListener('resize', sync);
+            vv.addEventListener('scroll', sync);
+            window.addEventListener('scroll', sync, { passive: true });
+            document.addEventListener('DOMContentLoaded', sync);
+        })();
+    </script>
+
     <!-- Mobile menu button: only when there is a drawer to open -->
     <script>
         document.addEventListener('DOMContentLoaded', function () {
