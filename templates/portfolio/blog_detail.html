@@ -2870,7 +2870,7 @@
 
         /* Progress bar below mobile header */
         .reading-progress {
-            top: 56px;
+            top: calc(56px + env(safe-area-inset-top, 0px));
             z-index: 99;
         }
 

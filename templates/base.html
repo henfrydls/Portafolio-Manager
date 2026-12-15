@@ -142,13 +142,18 @@
             top: 0;
             left: 0;
             right: 0;
-            height: 56px;
+            /* viewport-fit=cover lets the page draw under the status bar when
+               the mobile browser hides its toolbar; keep the header content
+               below it so it stays vertically centred. */
+            height: calc(56px + env(safe-area-inset-top, 0px));
+            padding-top: env(safe-area-inset-top, 0px);
             background: #ffffff;
             box-shadow: 0 1px 3px rgba(0,0,0,0.1);
             display: none;
             justify-content: space-between;
             align-items: center;
-            padding: 0 16px;
+            padding-left: 16px;
+            padding-right: 16px;
             z-index: 100; /* FIX-007: Reduced from 1100 to stay below drawer (z-index: 1002) - Refs #16 */
         }
 
@@ -395,7 +400,7 @@
             }
 
             body {
-                padding-top: 56px;
+                padding-top: calc(56px + env(safe-area-inset-top, 0px));
             }
 
             /* Hide standalone language switcher, show only in header */
