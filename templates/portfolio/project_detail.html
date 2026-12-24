@@ -79,10 +79,6 @@
                 <div class="mb-1">
                     <strong>{% trans "Created:" %}</strong> {{ project.created_at|date:"F Y" }}
                 </div>
-                <div class="mb-1">
-                    <strong>{% trans "Status" %}:</strong>
-                    <span class="badge bg-success">Completed</span>
-                </div>
                 {% if project.featured %}
                 <div class="mb-1">
                     <span class="badge bg-warning text-dark">
